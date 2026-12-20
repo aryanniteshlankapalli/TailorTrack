@@ -172,3 +172,29 @@ GitHub: https://github.com/Adeenaeman
 
 LinkedIn: https://www.linkedin.com/in/adeena-eman/
 
+
+---
+
+## 🚀 Enhanced Version – CN7021 Advanced Software Engineering (Group G.1.C, UEL)
+
+This fork extends the original TailorTrack by Adeena Eman (MIT Licence) with:
+
+| Enhancement | What it adds |
+|---|---|
+| 📏 Measurements module | 8 measurements (neck, chest, waist, hip, shoulder, sleeve, length, inseam) per customer and garment, with validation |
+| 🚚 Delivery pipeline | Pending → Stitching → Ready → Out for Delivery → Delivered, status history, days-left and overdue alerts |
+| 🤖 AI assistant | Chat with Claude, OpenAI or Gemini; optionally answers from the shop's own records |
+| ✅ Automated tests + CI | 21 pytest tests and a GitHub Actions workflow on Windows, macOS and Linux |
+
+### Run
+```bash
+pip install -r requirements.txt
+python tailortrack_v2.py
+```
+For the AI assistant, set `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` or `GEMINI_API_KEY`, or paste a key in the app.
+
+### Test
+```bash
+pip install pytest pytest-cov
+pytest -v --cov=tailortrack_v2
+```
